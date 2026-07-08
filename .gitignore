@@ -1,0 +1,17 @@
+# Menyembunyikan cache python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Lingkungan virtual
+venv/
+env/
+.env/
+
+# Data mentah sensitif (Keamanan Etika Data)
+*.csv
+*.xlsx
+
+# Konfigurasi Streamlit Secrets (Mencegah Hardcoding Prevention gagal)
+.streamlit/
+secrets.toml
